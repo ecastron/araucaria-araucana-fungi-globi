@@ -1,0 +1,6 @@
+step	unit	detections	asvs
+ASV reads in a library	library	16036	5905
+Cross-talk filter (>=2 reads, >=0.1% of library)	library	9032	3213
+Libraries merged to tree and compartment	tree x compartment	8679	3213
+Repeatable (>=2 trees)	tree x compartment	3788	596
+Named below kingdom: GloBI records	tree x compartment	3732	579

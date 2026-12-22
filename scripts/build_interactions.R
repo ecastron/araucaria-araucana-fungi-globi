@@ -219,6 +219,17 @@ stopifnot(
 write_tsv(interactions, "interactions.tsv", na = "")
 
 dir.create("summary", showWarnings = FALSE)
+
+# How many detections each step removes, for the README and the meeting slide
+step <- function(label, n_detections, n_asvs, unit) tibble(step = label, unit = unit, detections = n_detections, asvs = n_asvs)
+funnel <- bind_rows(
+  step("ASV reads in a library", nrow(long), n_distinct(long$asv), "library"),
+  step("Cross-talk filter (>=2 reads, >=0.1% of library)", nrow(lib_pass), n_distinct(lib_pass$asv), "library"),
+  step("Libraries merged to tree and compartment", nrow(detections), n_distinct(detections$asv), "tree x compartment"),
+  step("Repeatable (>=2 trees)", sum(detections$passes), n_distinct(detections$asv[detections$passes]), "tree x compartment"),
+  step("Named below kingdom: GloBI records", nrow(interactions), n_distinct(interactions$asvId), "tree x compartment")
+)
+write_tsv(funnel, "summary/filter_funnel.tsv")
 write_tsv(sensitivity, "summary/threshold_sensitivity.tsv")
 interactions |>
   count(targetBodyPartName, name = "records") |>
