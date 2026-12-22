@@ -1,0 +1,36 @@
+{
+  "query_date": "2026-12-22",
+  "globi_records_all_partners": 126,
+  "globi_interaction_types": {
+    "interactsWith": 6,
+    "pathogenOf": 2,
+    "eats": 6,
+    "hasHost": 82,
+    "vectorOf": 2,
+    "symbiontOf": 1,
+    "hasArbuscularMycorrhizalHost": 25,
+    "adjacentTo": 2
+  },
+  "globi_records_fungal_partners": 102,
+  "globi_fungal_families": 41,
+  "globi_fungal_genera": 60,
+  "this_dataset_records": 3732,
+  "this_dataset_families": 105,
+  "this_dataset_genera": 176,
+  "families_new_to_globi_for_host": 93,
+  "genera_new_to_globi_for_host": 170,
+  "families_shared": [
+    "Coryneliaceae",
+    "Didymellaceae",
+    "Helotiaceae",
+    "Mortierellaceae",
+    "Physalacriaceae",
+    "Plectosphaerellaceae",
+    "Pleosporaceae",
+    "Sclerotiniaceae",
+    "Sporidiobolaceae",
+    "Teratosphaeriaceae",
+    "Trichocomaceae",
+    "Venturiaceae"
+  ]
+}
